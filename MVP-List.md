@@ -8,7 +8,7 @@
 
 ## 2. New account creation, login, and guest/demo login
 - Users can sign up, sign in, log out
-- Users can access, upon authorization, their booked events, events for booking, and can manage those bookings
+- Users can access, upon authorization, their questions repo and the questions to those repos and be able to manage them
 - Users can use a demo login to try the site
 - Users will have the option to remember login id using local storage
 - User will see error messages if they fail any of the login, signup validations
@@ -25,9 +25,8 @@
 
 ## 4. FlashCard Study
 - A logged in user can study a flashcard repo owned by any user
-- A logged user can flip from study to watch for the different sides of the dlashcars
-- A logged in embassador can change the details of the event
-- a logged in embassador can delete a booking if its at least 48hrs before the scheduled time and there are not attendies
+- A logged user can flip from study to watch for the different sides of the flashcards
+- A logged in user can also do an 'auto study' option that cycles through the flashcards
 
 ## 5. Profile
 - Users can see all of the flashcard repos that are owned.
