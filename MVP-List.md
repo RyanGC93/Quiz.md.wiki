@@ -26,14 +26,17 @@
 ## 4. FlashCard Study
 - A logged in user can study a flashcard repo owned by any user
 - A logged user can flip from study to watch for the different sides of the flashcards
+- The flashcard is displayed in markdown
 - A logged in user can also do an 'auto study' option that cycles through the flashcards
+- All questions will be displayed after the flashcard component as a list
+- All questions can be toggle to display markdown or regular content
 
 ## 5. Profile
 - Users can see all of the flashcard repos that are owned.
-- Each repo is displayed as a card with options that redirect to editting the card or studying the card
+- Each repo is displayed as a card with options that redirect to editing the card or studying the card
 
 
 ## 7. Search bar
 - Logged in users can search for flashcard repo
 - Clicked on will redirect you to the the detail page of the event
-- The Searchbar has an autosuggest feature that displays the 5 most closest repos
+- The search bar has an autosuggest feature that displays five repos that satisfy the regular expression
