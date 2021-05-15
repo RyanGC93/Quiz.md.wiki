@@ -4,12 +4,12 @@
 
 As an **unauthorized user**, I want to **be able to login to the website via a form**, so that I can **access my private information**.
 
-### [](#flashcard)flashcard
+### [](#flashcard)Flash Card
 
 *   Will the user enter a username or an email address to login?
     *   User will login via email and password
 *   What routes should we use for login?
-    *   User will login via `/users/login` route
+    *   User will login via `/auth/login` route
 *   Where should the user be redirected after login?
     *   User will be redirected to the `/` homepage
 *   Will we allow OAuth authentication via a third party?
@@ -18,7 +18,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
     *   Display the message `Login Failed For The Password and Email`
 *   What happens if the user enters the wrong password?
     *   Display the message `Login Failed For The Password and Email`
-*   Should this story include allowing a user to reset their password?
+*   Should this application include allowing a user to reset their password?
     *   Not yet -- maybe in a future story
 *   Should logging in use session-based or use token-based authentication?
     *   We will use session-based auth
@@ -26,7 +26,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 ### [](#acceptance-criteria)Acceptance Criteria
 
 1.  **Given** that I'm a logged-out user and
-    *   **When** I'm on the `/users/login` route
+    *   **When** I'm on the `/auth/login` route
     *   **Then** there will be a login form with an email and password field and a "Login" button to submit the form.
 2.  **When** I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
     *   **Then** at the top of the form, "I will see a Login Failed For The Password and Email"`
@@ -39,12 +39,12 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
     *   **Then** I will still be logged in
 6.  **Given** that I am a logged-out user
     *   **When** I try to navigate to the homepage at the `/` route
-    *   **Then** I will be redirected to the `/users/login` route
+    *   **Then** I will be redirected to the `/auth/login` route
 
 [](#signup)Signup
 -----------------
 
-As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access Fitness Overflow**.
+As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access QuizMd**.
 
 ### [](#flashcard-1)flashcard
 
@@ -53,7 +53,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 *   Will we confirm their password during signup?
     *   Yes, the password will be compared with the 'confirm password' field
 *   What routes should we use for signup?
-    *   The /users/signup route will be used for signup
+    *   The /auth/signup route will be used for signup
 *   Where should the user be redirected after signup?
     *   The user will be redirected to the homepage after signup
 *   What happens if the user with the username or email already exists?
@@ -64,7 +64,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 ### [](#acceptance-criteria-1)Acceptance Criteria
 
 1.  **Given** that I'm a user who has not signed up yet and
-    *   **When** I'm on the `/users/signup` route
+    *   **When** I'm on the `/auth/signup` route
     *   **Then** there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
 2.  **When** I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
     *   **Then** at the top of the form, I will see a red message `User with that email or username already exists.`
@@ -81,9 +81,9 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 As a **first-time user who just wants to demo Worldly**, I want to **be able to try out the site with a demo user login via a single button click on the login and signup form**, so that I can **access Worldly without having to go through the trouble of creating a new account**.
 
-### [](#flashcard)flashcard
-*   How do I make sign in as a demo user?
-    *   A demo user is filled into the login form by default.
+### [](#flashcard)Flash Card
+*   How do I sign in as a demo user?
+    *   A demo user has a 'demo login' button and signs in with demo credentials.
 *   What can I do as a demo user?
     *   A demo user should be able to have full access to general user tools.
 
@@ -100,30 +100,30 @@ As a **first-time user who just wants to demo Worldly**, I want to **be able to 
 
 As a **logged-in user**, I want to **logout via a button on the navigation bar**, so that I can **hide my account information to the rest of the users on this device**.
 
-### [](#flashcard)flashcard
+### [](#flashcard)Flash Card
 *   What routes should we use for logout?
-    *   The 'users/logout' route will be used to logout
+    *   The 'auth/logout' route will be used to logout
 *   Where should the user be redirected for logout?
-    *   The user will be redirected to the '/users/login' route when logging out
+    *   The user will be redirected to the '/auth/login' route when logging out
 *   Where will the logout button be shown?
     *   The logout button will be shown in the top right-hand corner of every page
 
 ### [](#acceptance-criteria)Acceptance Criteria
 1.  **Given** that I'm a logged in user
     *   **When** I click on the logout button in the top right-hand corner
-    *   **Then** the '/users/logout' route will be used
-2.  **When** '/users/logout' route is used
-    *   **Then** The users authentication will be revoked and they will be redirected to the '/users/login' route
+    *   **Then** the '/auth/logout' route will be used
+2.  **When** '/auth/logout' route is used
+    *   **Then** The auth authentication will be revoked and they will be redirected to the '/auth/login' route
 
 
-[](#see-all-the-flashcard)See all Flashcard Repos
+[](#see-all-the-flashcard)See all Oened Flashcard Repos
 -----------------------------------------
 
-As a **logged-in user**, I want to **see all the flashcard repos that users have created as a list on the profile page**.
+As a **logged-in user**, I want to **see all the flashcard repos that I have created as a list on the profile page**.
 
 ### [](#flashcard)Flashcard repos
 *   What route should show all of the flashcard Repos?
-    *   The '/profile.' route should display all the flashcards repos owned by the use
+    *   The '/profile.' route should display all the flashcards repos owned by the user
 
 ### [](#acceptance-criteria)Acceptance Criteria
 1.  **Given** that I'm a logged in user
@@ -145,13 +145,11 @@ As a logged in user, I want to be able to search flashcard repos by keyword that
     *   Any flashcard repos that have a title that includes the search term will be shown.
 *   What order should the matching flashcard repos be displayed in?
     *   Matching flashcard repos will be displayed by newest first
-*   Will searching for flashcard repos require a page refresh?
-    *   No, the page will use AJAX to update the flashcard repos to only show the matching flashcard repos
 
 
 ### [](#acceptance-criteria)Acceptance Criteria
 1.  **Given** that I'm a logged in user on the '/' route
-    *   **When** I type in a keyword that matches in the search bar and click search
+    *   **When** I type in a keyword that matches in the search bar and an auto suggest 
     *   **Then** the database  will be queried to find matching flashcard and display them on the same page
 2.  **When** a list of flashcard is being displayed
     *   **Then** the flashcard will be ordered by newest first
@@ -164,22 +162,19 @@ As a logged in user, I want to be able to search flashcard repos by keyword that
 As a **logged-in user**, I want to **create a Flashcard repo via a form, so that I can **ask flashcard to other users**.
 
 *   What route should be used to create a Flashcard?
-    *   We will use the '/flashcard/ask' route to create a Flashcard
+    *   We will use the '/repo/' route to create a Flashcard
 *   Should the page be redirected after creating a Flashcard?
     *   Yes, redirect to the main page
 *   Should we confirm that flashcard have content filled in?
     *   Yes, all content should be required to be filled in.
 
 ### [](#acceptance-criteria)Acceptance Criteria
-1.  **Given** that I'm a logged in user on the '/' route
-    *   **When** I click the 'Ask a Flashcard' button on the top of the page
-    *   **Then** I will be redirected to the '/flashcard/ask' page and given a form to fill out
-2.  **Given** that I am on the '/flashcard/ask' page
-    *   **When** I fill in all of the form elements and click the 'Post Flashcard' button
-    *   **Then** The Flashcard will be created and I will be redirected to the main page
-3.  **Given** that I have not completely filled out the 'create Flashcard' form
-    *   **When** click the 'Post Flashcard' button
-    *   **Then** an error will be thrown displaying the inputs that we left blank
+1.  **Given** that I'm a logged in user on the any route
+    *   **When** I click the 'Create Quiz' button on the navbar
+    *   **Then** A Modal will appear with a form with input for repo title upon submission is redirected to the '/create/${id}' page and given a form to fill out
+2.  **Given** that I am on the '/create/{id}' page
+    *   **When** I fill in all of the form elements and click the add svg
+    *   **Then** The Flashcard Q/A will be created and added to the list for that repo
 
 [](#edit-a-Flashcard)Edit a Flashcard
 -----------------------------
@@ -190,14 +185,14 @@ As a **logged-in user**, I want to **be able to edit my own Flashcard that I cre
 
 ### [](#flashcard)flashcard
 *   What route should be used to edit posts?
-    *   The /Flashcard/FlashcardId/edit route
+    *   The '/create/{id}' route
 *   Who should be allowed to edit posts?
     *   Only the user who created the post
 
 
 
 ### [](#acceptance-criteria)Acceptance Criteria
-1.  **Given** that I'm a logged in user on a flashcard page
+1.  **Given** that I'm a logged in user on a  page
     *   **When** I click the 'edit' button at the bottom of the Flashcard
     *   **Then** I will be redirected to the '/Flashcard/FlashcardId/edit' page and given a form to fill out
 2.  **Given** that I am on the '/Flashcard/FlashcardId/edit' page
@@ -208,11 +203,11 @@ As a **logged-in user**, I want to **be able to edit my own Flashcard that I cre
 [](#delete-a-Flashcard)Delete a Flashcard
 ---------------------------------
 
-As a **logged-in user**, I want to **be able to delete my own Flashcard**, so that I can **retract my thoughts from the rest of the users so none of the users in Fitness Overflow can see it anymore, including myself**.
+As a **logged-in user**, I want to **be able to delete my own Flashcard**, so that I can **retract my thoughts from the rest of the users so none of the users in QuizMd can see it anymore, including myself**.
 
 ### [](#flashcard)flashcard
 *   What route should be used to delete a post?
-    *   The /Flashcard/FlashcardId/delete route
+    *   The '/create/{id}' route
 *   Who should be allowed to deleted a post?
     *   Only the user who created the post should be able to delete it
 *   Will the user be redirected after deleting a Flashcard?
@@ -220,13 +215,9 @@ As a **logged-in user**, I want to **be able to delete my own Flashcard**, so th
 
 ### [](#acceptance-criteria)Acceptance Criteria
 1.  **Given** that I'm a logged in user on a flashcard page
-    *   **When** I click the 'delete' button at the bottom of the Flashcard
-    *   **Then** a I will be redirected to a page to confirm the deletion
-2.  **Given** I want to delete the Flashcard
-    *   **When** I click 'yes'
-    *   **Then** The Flashcard will be deleted and I will be redirected to the homepage
-3.  **Given** I don't want to delete the Flashcard
-    *   **When** I click 'cancel'
-    *   **Then** The Flashcard will not be deleted and I will be put back on the main page
+    *   **When** I click the 'trash can' icon to the right of the Flashcard
+    *   **Then** the event will be deleted using the 'api/repo/{id}' delete method route 
+    *   **Then** the redux store will be updated causing a rerender to the list React list component removing the deleted item from the list
+
 
 
