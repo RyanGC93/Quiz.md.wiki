@@ -4,7 +4,7 @@
 
 As an **unauthorized user**, I want to **be able to login to the website via a form**, so that I can **access my private information**.
 
-### [](#flashcard)Flash Card
+### [](#FlashCard)Flash Card
 
 *   Will the user enter a username or an email address to login?
     *   User will login via email and password
@@ -46,7 +46,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 
 As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access QuizMd**.
 
-### [](#flashcard-1)flashcard
+### [](#FlashCard-1)FlashCard
 
 *   Will the user enter a username and an email address to signup?
     *   Yes, a username, email, and password is required for signup
@@ -81,7 +81,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 As a **first-time user who just wants to demo Worldly**, I want to **be able to try out the site with a demo user login via a single button click on the login and signup form**, so that I can **access Worldly without having to go through the trouble of creating a new account**.
 
-### [](#flashcard)Flash Card
+### [](#FlashCard)Flash Card
 *   How do I sign in as a demo user?
     *   A demo user has a 'demo login' button and signs in with demo credentials.
 *   What can I do as a demo user?
@@ -100,7 +100,7 @@ As a **first-time user who just wants to demo Worldly**, I want to **be able to 
 
 As a **logged-in user**, I want to **logout via a button on the navigation bar**, so that I can **hide my account information to the rest of the users on this device**.
 
-### [](#flashcard)Flash Card
+### [](#FlashCard)Flash Card
 *   What routes should we use for logout?
     *   The 'auth/logout' route will be used to logout
 *   Where should the user be redirected for logout?
@@ -116,56 +116,56 @@ As a **logged-in user**, I want to **logout via a button on the navigation bar**
     *   **Then** The auth authentication will be revoked and they will be redirected to the '/auth/login' route
 
 
-[](#see-all-the-flashcard)See all Oened Flashcard Repos
+[](#see-all-the-FlashCard)See all Oened FlashCard Repos
 -----------------------------------------
 
-As a **logged-in user**, I want to **see all the flashcard repos that I have created as a list on the profile page**.
+As a **logged-in user**, I want to **see all the FlashCard repos that I have created as a list on the profile page**.
 
-### [](#flashcard)Flashcard repos
-*   What route should show all of the flashcard Repos?
-    *   The '/profile.' route should display all the flashcards repos owned by the user
+### [](#FlashCard)FlashCard repos
+*   What route should show all of the FlashCard Repos?
+    *   The '/profile.' route should display all the FlashCards repos owned by the user
 
 ### [](#acceptance-criteria)Acceptance Criteria
 1.  **Given** that I'm a logged in user
     *   **When** I'm on the '/' route
-    *   **Then** all of the flashcard repos will be displayed on the profile page
+    *   **Then** all of the FlashCard repos will be displayed on the profile page
 2.  **Given** that I am on the '/' route
-    *   **When** there are flashcard to be displayed
-    *   **Then** the flashcard will be ordered by newest first
+    *   **When** there are FlashCard to be displayed
+    *   **Then** the FlashCard will be ordered by newest first
 
 
-[](#search-for-flashcard)Search for Other flashcard repos
+[](#search-for-FlashCard)Search for Other FlashCard repos
 -----------------------------------------
-As a logged in user, I want to be able to search flashcard repos by keyword that fulfill my search criteria and suggest repos.
+As a logged in user, I want to be able to search FlashCard repos by keyword that fulfill my search criteria and suggest repos.
 
-### [](#flashcard)flashcard
-*   What route is used to display matching flashcard?
-    *   The /api/search route will be used query the database for matching flashcard
-*   How should the flashcard repos be queried?
-    *   Any flashcard repos that have a title that includes the search term will be shown.
-*   What order should the matching flashcard repos be displayed in?
-    *   Matching flashcard repos will be displayed by newest first
+### [](#FlashCard)FlashCard
+*   What route is used to display matching FlashCard?
+    *   The /api/search route will be used query the database for matching FlashCard
+*   How should the FlashCard repos be queried?
+    *   Any FlashCard repos that have a title that includes the search term will be shown.
+*   What order should the matching FlashCard repos be displayed in?
+    *   Matching FlashCard repos will be displayed by newest first
 
 
 ### [](#acceptance-criteria)Acceptance Criteria
 1.  **Given** that I'm a logged in user on the '/' route
     *   **When** I type in a keyword that matches in the search bar and an auto suggest 
-    *   **Then** the database  will be queried to find matching flashcard and display them on the same page
-2.  **When** a list of flashcard is being displayed
-    *   **Then** the flashcard will be ordered by newest first
+    *   **Then** the database  will be queried to find matching FlashCard and display them on the same page
+2.  **When** a list of FlashCard is being displayed
+    *   **Then** the FlashCard will be ordered by newest first
 
 
 
-[](#create-a-Flashcard)Create a Flashcard
+[](#create-a-FlashCard)Create a FlashCard
 ---------------------------------
 
-As a **logged-in user**, I want to **create a Flashcard repo via a form, so that I can **ask flashcard to other users**.
+As a **logged-in user**, I want to **create a FlashCard repo via a form, so that I can **ask FlashCard to other users**.
 
-*   What route should be used to create a Flashcard?
-    *   We will use the '/repo/' route to create a Flashcard
-*   Should the page be redirected after creating a Flashcard?
+*   What route should be used to create a FlashCard?
+    *   We will use the '/repo/' route to create a FlashCard
+*   Should the page be redirected after creating a FlashCard?
     *   Yes, redirect to the main page
-*   Should we confirm that flashcard have content filled in?
+*   Should we confirm that FlashCard have content filled in?
     *   Yes, all content should be required to be filled in.
 
 ### [](#acceptance-criteria)Acceptance Criteria
@@ -174,16 +174,16 @@ As a **logged-in user**, I want to **create a Flashcard repo via a form, so that
     *   **Then** A Modal will appear with a form with input for repo title upon submission is redirected to the '/create/${id}' page and given a form to fill out
 2.  **Given** that I am on the '/create/{id}' page
     *   **When** I fill in all of the form elements and click the add svg
-    *   **Then** The Flashcard Q/A will be created and added to the list for that repo
+    *   **Then** The FlashCard Q/A will be created and added to the list for that repo
 
-[](#edit-a-Flashcard)Edit a Flashcard
+[](#edit-a-FlashCard)Edit a FlashCard
 -----------------------------
 
-As a **logged-in user**, I want to **be able to edit my own Flashcard that I created and show others that I edited it**, so that I can **better convey my thoughts and let others know that my thoughts may have changed**.
+As a **logged-in user**, I want to **be able to edit my own FlashCard that I created and show others that I edited it**, so that I can **better convey my thoughts and let others know that my thoughts may have changed**.
 
 
 
-### [](#flashcard)flashcard
+### [](#FlashCard)FlashCard
 *   What route should be used to edit posts?
     *   The '/create/{id}' route
 *   Who should be allowed to edit posts?
@@ -193,29 +193,29 @@ As a **logged-in user**, I want to **be able to edit my own Flashcard that I cre
 
 ### [](#acceptance-criteria)Acceptance Criteria
 1.  **Given** that I'm a logged in user on a  page
-    *   **When** I click the 'edit' button at the bottom of the Flashcard
-    *   **Then** I will be redirected to the '/Flashcard/FlashcardId/edit' page and given a form to fill out
-2.  **Given** that I am on the '/Flashcard/FlashcardId/edit' page
-    *   **When** I modify the form elements and click the 'Edit Flashcard' button
-    *   **Then** I will be redirected to the edited Flashcard
+    *   **When** I click the 'edit' button at the bottom of the FlashCard
+    *   **Then** I will be redirected to the '/FlashCard/FlashCardId/edit' page and given a form to fill out
+2.  **Given** that I am on the '/FlashCard/FlashCardId/edit' page
+    *   **When** I modify the form elements and click the 'Edit FlashCard' button
+    *   **Then** I will be redirected to the edited FlashCard
 
 
-[](#delete-a-Flashcard)Delete a Flashcard
+[](#delete-a-FlashCard)Delete a FlashCard
 ---------------------------------
 
-As a **logged-in user**, I want to **be able to delete my own Flashcard**, so that I can **retract my thoughts from the rest of the users so none of the users in QuizMd can see it anymore, including myself**.
+As a **logged-in user**, I want to **be able to delete my own FlashCard**, so that I can **retract my thoughts from the rest of the users so none of the users in QuizMd can see it anymore, including myself**.
 
-### [](#flashcard)flashcard
+### [](#FlashCard)FlashCard
 *   What route should be used to delete a post?
     *   The '/create/{id}' route
 *   Who should be allowed to deleted a post?
     *   Only the user who created the post should be able to delete it
-*   Will the user be redirected after deleting a Flashcard?
+*   Will the user be redirected after deleting a FlashCard?
     *   Yes, the user will be redirected to the home page
 
 ### [](#acceptance-criteria)Acceptance Criteria
-1.  **Given** that I'm a logged in user on a flashcard page
-    *   **When** I click the 'trash can' icon to the right of the Flashcard
+1.  **Given** that I'm a logged in user on a FlashCard page
+    *   **When** I click the 'trash can' icon to the right of the FlashCard
     *   **Then** the event will be deleted using the 'api/repo/{id}' delete method route 
     *   **Then** the redux store will be updated causing a rerender to the list React list component removing the deleted item from the list
 
